@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Cadastro</h2>
+
+    <form id="cadastroForm" novalidate>
+
+        <div class="campo">
+            <input id="nome" name="nome" placeholder="Nome" required>
+            <small id="nome-error"></small>
+        </div>
+
+        <div class="campo">
+            <input id="email" name="email" type="email" placeholder="E-mail" required>
+            <small id="email-error"></small>
+        </div>
+
+        <div class="campo">
+            <input id="senha" name="senha" type="password" placeholder="Senha" required>
+            <small id="senha-error"></small>
+        </div>
+
+        <div id="strengthBar" class="strength-bar"></div>
+        <div id="strengthText" class="strength-text"></div>
+
+        <div class="campo">
+            <input id="confirmarSenha" name="confirmarSenha" type="password" placeholder="Confirmar senha" required>
+            <small id="confirmarSenha-error"></small>
+        </div>
+
+        <button id="submitBtn" type="submit">
+            <span class="btn-text">Cadastrar</span>
+            <span class="spinner hidden"></span>
+        </button>
+
+    </form>
+
+    <div id="successMessage" class="success hidden">
+        ✅ Cadastro realizado com sucesso!
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
